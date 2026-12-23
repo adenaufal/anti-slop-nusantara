@@ -1,0 +1,58 @@
+{
+  "javanese": {
+    "code": "jav",
+    "first_person": ["aku", "awak", "awakku", "kula", "kulo"],
+    "wacana": ["yo", "ya", "nah", "lah", "lha", "kok", "lho", "ta", "to", "toh", "je", "sih", "se", "wae", "ae", "jare", "jarene", "mosok", "pancen", "ancen", "ancene", "ngono", "ngunu", "ngene", "tok", "mbok"],
+    "demonstrativa": ["iku", "kuwi", "kui", "iki", "kae"],
+    "negasi": ["ora", "gak", "ga", "ra", "dudu", "durung"],
+    "konektif_formal": ["kanthi", "saliyane", "salajengipun", "mula", "sanajan", "senajan", "dening", "yaiku", "inggih", "ingkang", "kang", "saengga", "awit", "maneka"],
+    "pembuka_formal": ["saliyane", "kanthi", "mula", "sanajan", "senajan", "kejaba"],
+    "pembuka_era": ["ing jaman", "ing era", "jaman saiki", "ing donya modern"],
+    "penutup_moral": ["kudu", "ayo", "mula", "mulane", "kita"]
+  },
+  "sundanese": {
+    "code": "sun",
+    "first_person": ["abdi", "kuring", "urang", "aing", "simkuring"],
+    "wacana": ["teh", "mah", "oge", "ge", "atuh", "nya", "kitu", "kieu", "da", "tah", "we", "wae", "heula", "euy", "geuning", "pan", "apan", "ketang", "cenah"],
+    "demonstrativa": ["ieu", "eta", "itu"],
+    "negasi": ["teu", "henteu", "moal", "lain", "ulah", "tong", "can", "acan"],
+    "konektif_formal": ["nyaeta", "kalayan", "dumasar", "salajengna", "saterasna", "salian", "sajaba", "sanajan", "kukituna", "antukna", "mangrupa", "mangrupikeun", "mangrupakeun", "sarta", "sacara"],
+    "pembuka_formal": ["salian", "sajaba", "sanajan", "kalayan", "dumasar", "kukituna"],
+    "pembuka_era": ["dina jaman", "di jaman", "jaman ayeuna", "dina era", "di era"],
+    "penutup_moral": ["kudu", "kedah", "hayu", "urang", "mari"]
+  },
+  "minangkabau": {
+    "code": "min",
+    "first_person": ["ambo", "awak", "den", "wak", "aden", "denai"],
+    "wacana": ["bana", "se", "sajo", "juo", "lah", "lai", "do", "pulo", "lo", "mah", "kok", "kan", "nah", "yo", "ma", "gai"],
+    "demonstrativa": ["ko", "iko", "itu", "tu"],
+    "negasi": ["indak", "ndak", "alun", "bukan", "jan"],
+    "konektif_formal": ["yaitu", "namun", "oleh", "dengan", "adalah", "adolah", "marupokan", "merupakan", "sahinggo", "sehingga", "salain", "selain", "sacaro", "tasabuik", "tersebut", "kudian", "kemudian", "bahwa", "manuruik"],
+    "pembuka_formal": ["salain", "selain", "namun", "oleh", "dengan", "adopun"],
+    "pembuka_era": ["di era", "pado zaman", "di zaman", "di maso kini", "pado era", "pado maso kini"],
+    "penutup_moral": ["harus", "mari", "marilah", "kito", "paralu", "musti"]
+  },
+  "batak-toba": {
+    "code": "btk",
+    "first_person": ["au", "ahu", "hami", "hita", "iba"],
+    "wacana": ["bah", "ate", "ale", "nian", "hian", "tong", "muse", "dope", "tung", "attong", "antong"],
+    "partikel_gramatikal": ["do", "ma", "pe"],
+    "demonstrativa": ["i", "on", "an"],
+    "negasi": ["ndang", "dang", "inda", "unang", "ulang"],
+    "konektif_formal": ["ima", "jala", "alani", "marhite", "dohot", "laos"],
+    "pembuka_formal": ["marhite", "alani", "jala"],
+    "pembuka_era": ["di zaman", "di jaman", "di era"],
+    "penutup_moral": ["ingkon", "hita", "porlu", "beta"]
+  },
+  "_id_fungsi": ["yang", "dengan", "untuk", "adalah", "tersebut", "merupakan", "karena", "sangat", "tetapi", "namun"],
+  "_penanda_varietas": {
+    "javanese": {
+      "arek": ["ambek", "gak", "isok", "maeng", "koyok", "ngunu", "nag", "onok", "kon", "ancen", "ancene"],
+      "tengahan": ["karo", "kuwi", "kui", "neng", "ning", "yen", "ngono", "wis"]
+    },
+    "batak-toba": {
+      "toba": ["ndang", "dang", "nunga", "alai", "jala", "hian", "tung", "nuaeng", "saonari", "ianggo", "tingki", "laho", "nasida"],
+      "mandailing": ["inda", "indape", "madung", "giot", "tai", "sannari", "anggo", "halei", "doma", "dei", "doppak", "sidung", "songonon"]
+    }
+  }
+}

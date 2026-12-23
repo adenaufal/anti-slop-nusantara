@@ -17,9 +17,10 @@ Jangan menambah aturan untuk masalah yang belum terbukti muncul.
 [5] VARIAN         SKILL-lite, AGENTS, GEMINI, system-prompt (baru setelah [4])
 ```
 
-Posisi sekarang: Jawa di tahap [3]. Sunda, Minang, Batak baru saja
-menyelesaikan separuh tahap [1] (baseline korpus penutur asli sudah dihitung,
-lihat `*/research/native-baseline.json`). Melayu diblokir keputusan varian.
+Posisi sekarang: Jawa, Sunda, dan Minang di tahap [3], langkah 3 (paket putaran 1
+ada di `*/research/rounds/round-1-packet.md`, tinggal dikirim). Batak di ujung
+tahap [1], menunggu penilaian penutur atas probe model. Melayu diblokir keputusan
+varian.
 
 ---
 
@@ -29,7 +30,8 @@ Satu siklus = kira-kira satu minggu kalender, ~2 jam kerja kamu, ~20 menit
 per reviewer.
 
 **Langkah 1, Generate (30 menit).**
-Install SKILL.md versi terbaru (Claude.ai: Settings > Skills > Install from
+Bungkus dulu dengan `python3 tools/build_skill.py <bahasa>` supaya
+`common/structural-core.md` ikut terpasang, lalu install hasilnya (Claude.ai: Settings > Skills > Install from
 file; atau Claude Code: taruh di `.claude/skills/`). Buka chat BARU (context
 bersih, wajib), jalankan 12 prompt golden test set satu per satu. Simpan
 output ke `research/rounds/round-N-output.md`, satu blok per prompt, diberi
@@ -39,7 +41,8 @@ nomor. Jangan cherry-pick; kalau outputnya jelek, justru itu datanya.
 Sebelum ke reviewer, buang kegagalan yang bisa kamu tangkap sendiri: dash,
 kata Indonesia fungsi (yang/dengan/untuk), pola kalimat seragam. Kalau ada,
 perbaiki SKILL.md dulu dan generate ulang. Menit reviewer terlalu mahal untuk
-menangkap hal yang bisa di-grep.
+menangkap hal yang bisa di-grep. Jalankan
+`python3 tools/screen.py round <bahasa> <berkas>`.
 
 **Langkah 3, Kirim packet (10 menit).**
 Kirim HANYA output (bukan SKILL.md, bukan aturan) + instruksi reviewer yang
@@ -112,31 +115,24 @@ bilingual asli.
 
 ### Catatan per bahasa (dari baseline yang sudah dihitung)
 
-**Sunda** (9.594 paragraf, baseline di `sundanese/research/native-baseline.json`):
-partikel 47/1000 kata (teh, mah, oge, nya, kitu, atuh), kalimat 14,9±7,8,
-kebocoran kata fungsi ID nyaris nol (0,1/1000). Pola sama persis dengan Jawa,
-jadi prototipe Sunda = SKILL.md Jawa dengan lapisan bahasa diganti: register
-loma/lemes menggantikan ngoko/krama (lemes punya arah, ke atas dan ke bawah,
-catat di register-guide), partikel khas (mah/teh adalah identitas tulisan
-Sunda), dan ortografi eu/é/e yang sering dirusak model.
+**Sunda** (9.594 paragraf): sekitar sepertiga korpus ditulis dengan huruf é dan
+profilnya jauh berbeda (partikel 15,5 per 1000 kata lawan 41,7), mungkin karena
+bantuan terjemahan mesin. Baseline utama memakai 6.528 paragraf tanpa é. Tanyakan
+ke reviewer mana yang terasa asli sebelum aturan ejaan dan partikel dikunci.
+Angka "nya" di baseline lama salah: regex-nya memecah "nyaéta".
 
-**Minangkabau** (8.608 paragraf): partikel TERTINGGI kedua, 71/1000 kata
-(ko, tu, nyo, bana, lah, indak/ndak), tapi kata-kata beririsan ID juga tinggi
-(15/1000) karena bahasanya memang dekat ID. Implikasi: lapisan anti-calque
-lebih tipis, fokus geser ke (a) korespondensi fonologis yang konsisten
-(-kan menjadi -an, -nya menjadi -nyo, a akhir menjadi o) karena model sering
-setengah-setengah, dan (b) partikel. Prototipe Minang paling murah dari semua.
+**Minangkabau** (8.604 paragraf): *-nyo* konsisten (43.720 lawan 317 *-nya*), tapi
+*-kan* menjadi *-an* **tidak** mutlak, penutur menulis dua-duanya. *yang* juga
+muncul 9.103 kali di samping *nan*, jadi bukan kesalahan fatal. Kegagalan model
+kecil paling kasar di sini: kata fungsi Indonesia 64 per 1000 kata.
 Peringatan riset: JANGAN pakai Wikipedia Minang sebagai referensi, mayoritas
 hasil bot-translation.
 
-**Batak** (4.908 paragraf): partikel TERTINGGI, 96/1000 kata, didominasi
-partikel gramatikal do/ma/pe yang wajib secara sintaksis, bukan sekadar rasa.
-Artinya kegagalan model di sini adalah GRAMATIKA, bukan gaya, sesuai ekspektasi
-scope terbatas. Dua tugas sebelum prototipe: (1) verifikasi varietas korpus,
-NusaWrites melabeli "btk" tanpa menyebut Toba/Karo/dll (teksnya terlihat Toba:
-molo, alai, dung, tapi pastikan lewat appendix paper atau reviewer), (2) probe
-kemampuan model: minta 5 paragraf Toba ke tiap model, kalau reviewer bilang
-di bawah 50% gramatikal, format skill berubah jadi panduan-edit-manusia.
+**Batak**: korpusnya campuran Toba (2.431 paragraf) dan Mandailing (1.676), sudah
+dipisah. Di Toba, do/ma/pe 52,7 per 1000 kata dan wajib secara sintaksis, jadi
+kegagalan model di sini adalah GRAMATIKA, bukan gaya. Probe 15 paragraf sudah
+ada di `batak-toba/research/samples/`. Kalau reviewer bilang di bawah 50%
+gramatikal, format skill berubah jadi panduan-edit-manusia.
 
 **Melayu**: masih diblokir keputusan varian (Riau kolokial / Melayu umum /
 Bahasa Melayu Malaysia). NusaWrites TIDAK punya split Melayu, yang ada Betawi
@@ -148,7 +144,7 @@ menentukan apakah Melayu masuk jadwal atau keluar dari v1 repo.
 
 ## Sinkronisasi common core
 
-`common/structural-core.md` ber-tag `core: v2.0`. Kalau repo utama
+`common/structural-core.md` ber-tag `core: v4.2`. Kalau repo utama
 (anti-slop-writing) merilis update core (misal "pergeseran 2027"), naikkan
 tag di sini dan audit tiap SKILL.md bahasa terhadap perubahan itu, satu PR,
 semua bahasa sekaligus. Grep tag-nya untuk tahu posisi sync.

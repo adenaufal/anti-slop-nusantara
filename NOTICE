@@ -1,7 +1,8 @@
 anti-slop-nusantara
 Copyright (c) 2026 Ade Naufal Ammar
 
-javanese/research/native-reference-samples.csv and per-language
-research baselines contain excerpts and statistics derived from
+*/research/native-reference-samples.csv, the "Natural" examples in
+sundanese/SKILL.md and minangkabau/SKILL.md, quotes in per-language
+research files, and the research baselines contain excerpts and statistics derived from
 NusaWrites (IndoNLP, https://github.com/IndoNLP/nusa-writes),
 licensed under the Apache License 2.0.
