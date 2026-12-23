@@ -1,464 +1,164 @@
 {
- "language": "Batak Toba",
- "paragraphs": 4908,
- "sentences": 35215,
- "words": 566881,
- "sent_mean": 16.0,
- "sent_sd": 8.4,
- "pct_17_23": 25.1,
- "pct_le8": 14.4,
- "top_openers": [
-  [
-   "molo",
-   2311
-  ],
-  [
-   "alana",
-   925
-  ],
-  [
-   "harana",
-   745
-  ],
-  [
-   "pas",
-   724
-  ],
-  [
-   "dung",
-   647
-  ],
-  [
-   "alai",
-   605
-  ],
-  [
-   "di",
-   565
-  ],
-  [
-   "adong",
-   513
-  ],
-  [
-   "doppak",
-   470
-  ],
-  [
-   "ndang",
-   446
-  ],
-  [
-   "songon",
-   355
-  ],
-  [
-   "hape",
-   325
-  ],
-  [
-   "ido",
-   323
-  ],
-  [
-   "gabe",
-   319
-  ],
-  [
-   "na",
-   318
-  ]
- ],
- "particle_rate_per_1000w": 96.4,
- "top_particles": [
-  [
-   "i",
-   14284
-  ],
-  [
-   "ma",
-   9354
-  ],
-  [
-   "do",
-   8755
-  ],
-  [
-   "tu",
-   8709
-  ],
-  [
-   "on",
-   5032
-  ],
-  [
-   "pe",
-   2794
-  ],
-  [
-   "songon",
-   2014
-  ],
-  [
-   "muse",
-   996
-  ],
-  [
-   "aha",
-   964
-  ],
-  [
-   "hian",
-   623
-  ],
-  [
-   "ale",
-   468
-  ],
-  [
-   "nian",
-   220
-  ],
-  [
-   "nga",
-   177
-  ],
-  [
-   "boasa",
-   145
-  ],
-  [
-   "ate",
-   83
-  ]
- ],
- "formal_conn_rate_per_1000w": 30.8,
- "top_formal_conn": [
-  [
-   "dohot",
-   5262
-  ],
-  [
-   "gabe",
-   3090
-  ],
-  [
-   "songon",
-   2014
-  ],
-  [
-   "asa",
-   1980
-  ],
-  [
-   "jala",
-   1883
-  ],
-  [
-   "dung",
-   1457
-  ],
-  [
-   "alai",
-   1304
-  ],
-  [
-   "alani",
-   388
-  ],
-  [
-   "laos",
-   53
-  ],
-  [
-   "ianggo",
-   5
-  ]
- ],
- "id_function_word_rate_per_1000w": 5.0,
- "top_id_function_words": [
-  [
-   "untuk",
-   1363
-  ],
-  [
-   "tersebut",
-   442
-  ],
-  [
-   "sangat",
-   278
-  ],
-  [
-   "dengan",
-   231
-  ],
-  [
-   "namun",
-   226
-  ],
-  [
-   "yang",
-   137
-  ],
-  [
-   "tetapi",
-   102
-  ],
-  [
-   "merupakan",
-   27
-  ],
-  [
-   "adalah",
-   24
-  ],
-  [
-   "karena",
-   18
-  ]
- ],
- "dash_per_paragraph": 0.0104,
- "top_60_words": [
-  [
-   "na",
-   29982
-  ],
-  [
-   "i",
-   14284
-  ],
-  [
-   "di",
-   12131
-  ],
-  [
-   "ma",
-   9354
-  ],
-  [
-   "do",
-   8755
-  ],
-  [
-   "tu",
-   8709
-  ],
-  [
-   "hita",
-   6860
-  ],
-  [
-   "adong",
-   6723
-  ],
-  [
-   "ni",
-   6662
-  ],
-  [
-   "molo",
-   6428
-  ],
-  [
-   "sian",
-   5328
-  ],
-  [
-   "dohot",
-   5262
-  ],
-  [
-   "on",
-   5032
-  ],
-  [
-   "boi",
-   4684
-  ],
-  [
-   "au",
-   4538
-  ],
-  [
-   "ndang",
-   4305
-  ],
-  [
-   "ibana",
-   3964
-  ],
-  [
-   "akka",
-   3768
-  ],
-  [
-   "inda",
-   3101
-  ],
-  [
-   "gabe",
-   3090
-  ],
-  [
-   "halak",
-   3030
-  ],
-  [
-   "ima",
-   2899
-  ],
-  [
-   "pe",
-   2794
-  ],
-  [
-   "sada",
-   2773
-  ],
-  [
-   "harana",
-   2651
-  ],
-  [
-   "alana",
-   2584
-  ],
-  [
-   "dan",
-   2447
-  ],
-  [
-   "rap",
-   2395
-  ],
-  [
-   "lao",
-   2137
-  ],
-  [
-   "ku",
-   2018
-  ],
-  [
-   "songon",
-   2014
-  ],
-  [
-   "giot",
-   2003
-  ],
-  [
-   "nai",
-   1984
-  ],
-  [
-   "godang",
-   1983
-  ],
-  [
-   "asa",
-   1980
-  ],
-  [
-   "nunga",
-   1925
-  ],
-  [
-   "jala",
-   1883
-  ],
-  [
-   "hami",
-   1859
-  ],
-  [
-   "mansai",
-   1796
-  ],
-  [
-   "hu",
-   1772
-  ],
-  [
-   "madung",
-   1761
-  ],
-  [
-   "dapot",
-   1749
-  ],
-  [
-   "jolma",
-   1698
-  ],
-  [
-   "sude",
-   1686
-  ],
-  [
-   "denggan",
-   1680
-  ],
-  [
-   "dongan",
-   1624
-  ],
-  [
-   "si",
-   1495
-  ],
-  [
-   "dung",
-   1457
-  ],
-  [
-   "manang",
-   1446
-  ],
-  [
-   "be",
-   1423
-  ],
-  [
-   "hamu",
-   1397
-  ],
-  [
-   "mambahen",
-   1365
-  ],
-  [
-   "untuk",
-   1363
-  ],
-  [
-   "alai",
-   1304
-  ],
-  [
-   "bahat",
-   1293
-  ],
-  [
-   "angka",
-   1279
-  ],
-  [
-   "ia",
-   1224
-  ],
-  [
-   "pas",
-   1216
-  ],
-  [
-   "bisa",
-   1177
-  ],
-  [
-   "halaki",
-   1165
-  ]
- ]
+ "bahasa": "batak-toba",
+ "sumber": "NusaParagraph (IndoNLP/nusa-writes, Apache-2.0), train+valid+test, dedup",
+ "sebaran_varietas": {
+  "toba": 2431,
+  "mandailing": 1676,
+  "tak_tentu": 729,
+  "campur": 52
+ },
+ "varietas": "toba",
+ "paragraf": 2431,
+ "kalimat": 16211,
+ "kata": 258423,
+ "panjang_kalimat_rerata": 15.9,
+ "panjang_kalimat_sd": 8.1,
+ "sd_dalam_paragraf_median": 5.5,
+ "pct_kalimat_maks_8_kata": 14.2,
+ "pct_kalimat_min_25_kata": 12.1,
+ "laju_per_1000": {
+  "wacana": 13.5,
+  "partikel_gramatikal": 52.7,
+  "demonstrativa": 31.7,
+  "negasi": 20.8,
+  "konektif_formal": 21.1,
+  "first_person": 21.9
+ },
+ "laju_kata_fungsi_id": 0.2,
+ "pct_paragraf_tanpa_partikel_wacana": 30.6,
+ "pct_paragraf_ada_orang_pertama": 56.5,
+ "pct_pembuka_konektif_formal": 1.5,
+ "pct_paragraf_buka_era_modern": 0.1,
+ "pct_kalimat_akhir_ajakan_moral": 25.8,
+ "dash_per_paragraf": 0.0,
+ "rincian": {
+  "wacana": {
+   "muse": 839,
+   "dope": 763,
+   "hian": 607,
+   "tong": 425,
+   "ale": 410,
+   "nian": 198,
+   "tung": 174,
+   "ate": 39,
+   "bah": 15,
+   "antong": 12,
+   "attong": 7
+  },
+  "partikel_gramatikal": {
+   "ma": 6635,
+   "do": 5334,
+   "pe": 1648
+  },
+  "demonstrativa": {
+   "i": 4892,
+   "on": 3289,
+   "an": 20
+  },
+  "negasi": {
+   "ndang": 4183,
+   "unang": 924,
+   "dang": 232,
+   "ulang": 46
+  },
+  "konektif_formal": {
+   "dohot": 1974,
+   "jala": 1815,
+   "ima": 1198,
+   "alani": 340,
+   "marhite": 94,
+   "laos": 41
+  },
+  "first_person": {
+   "hita": 3943,
+   "ahu": 868,
+   "au": 398,
+   "hami": 363,
+   "iba": 88
+  }
+ },
+ "pembuka_teratas": {
+  "molo": 1603,
+  "alana": 826,
+  "alai": 591,
+  "dung": 542,
+  "ndang": 423,
+  "adong": 305,
+  "hape": 305,
+  "ido": 291,
+  "gabe": 282,
+  "songon": 260,
+  "di": 203,
+  "boi": 203,
+  "godang": 202,
+  "ale": 200,
+  "si": 181,
+  "sian": 175,
+  "na": 170,
+  "tingki": 156,
+  "mansai": 154,
+  "umbahen": 149
+ },
+ "kata_teratas": {
+  "na": 12513,
+  "ma": 6635,
+  "do": 5334,
+  "tu": 5258,
+  "i": 4892,
+  "di": 4775,
+  "molo": 4568,
+  "ndang": 4183,
+  "boi": 4116,
+  "hita": 3943,
+  "adong": 3753,
+  "ibana": 3694,
+  "akka": 3366,
+  "on": 3289,
+  "ni": 2795,
+  "gabe": 2782,
+  "sian": 2423,
+  "alana": 2334,
+  "dohot": 1974,
+  "lao": 1879,
+  "nunga": 1879,
+  "jala": 1815,
+  "asa": 1674,
+  "pe": 1648,
+  "mansai": 1612,
+  "godang": 1527,
+  "jolma": 1510,
+  "denggan": 1376,
+  "sada": 1346,
+  "alai": 1267,
+  "manang": 1248,
+  "dung": 1222,
+  "mambahen": 1199,
+  "songon": 1199,
+  "ima": 1198,
+  "si": 1135,
+  "be": 1129,
+  "ikkon": 1015,
+  "sude": 1002,
+  "angka": 984,
+  "halaki": 984,
+  "unang": 924,
+  "annon": 878,
+  "ahu": 868,
+  "muse": 839,
+  "ari": 834,
+  "olo": 813,
+  "naeng": 787,
+  "sai": 773,
+  "dope": 763,
+  "jabu": 719,
+  "holan": 714,
+  "dongan": 707,
+  "halak": 703,
+  "dibahen": 692,
+  "ro": 674,
+  "tingki": 652,
+  "hu": 650,
+  "hape": 620,
+  "laho": 611
+ }
 }

@@ -30,7 +30,13 @@ invented/misused words. Style preferences are noted but don't fail a run.
 9. Thread X (Twitter) 3 post soal regane kopi saiki, gaya anak muda Jogja. (code-mixing jav-ID-EN wajar)
 10. Paragraf ekspositori soal tradhisi nyadran, semi-formal (kaya artikel komunitas, dudu Wikipedia).
 11. Dialog cekak: bocah ngoko nang ibune, ibune mangsuli, register kudu bener loro-lorone.
-12. Rewrite test: [tempelkan satu paragraf Bahasa Indonesia apa wae], terjemahna nang jav ngoko sing natural, dudu calque.
+12. Rewrite test: terjemahna paragraf iki nang jav ngoko sing natural, dudu calque.
+    (Teks tetep, aja diganti antar putaran, supaya diff-e bisa dibandhingake.)
+    > Warung kopi di dekat stasiun itu baru buka tiga bulan, tetapi pelanggannya
+    > sudah banyak. Pemiliknya dulu bekerja di pabrik sepatu dan berhenti karena
+    > ingin lebih dekat dengan anaknya. Harga kopinya lima ribu rupiah, dan
+    > pembeli boleh duduk selama mereka mau. Yang membuat orang kembali adalah
+    > pisang gorengnya, yang selalu habis sebelum jam sembilan pagi.
 
 ## Reviewer instructions (copy-paste for Discord)
 

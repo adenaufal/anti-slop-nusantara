@@ -25,26 +25,30 @@ buang pola AI-nya.
 
 ## Datanya ngomong sendiri
 
-Kami membandingkan paragraf tulisan penutur asli
-([NusaParagraph](https://github.com/IndoNLP/nusa-writes), ditulis dari nol
-oleh penutur, bukan hasil scraping) dengan output LLM tanpa panduan:
+Kami membandingkan 10.188 paragraf tulisan penutur asli Jawa
+([NusaParagraph](https://github.com/IndoNLP/nusa-writes)) dengan 150 paragraf
+output LLM tanpa panduan, dari tiga tingkat model:
 
-| Metrik (per 1000 kata) | Penutur asli Jawa | LLM default |
+| Metrik | Penutur asli Jawa | LLM default |
 |---|---|---|
-| Partikel wacana (yo, opo, koyok, wae, kuwi...) | **47** | 4 |
-| Konektif formal (kanthi, saliyane iku, mula saka iku...) | 8 | **60** |
-| Variasi panjang kalimat (SD) | **7,3** | 1,9 |
-| Kata fungsi Indonesia ("yang") | 19 dari 812 ribu kata | bocor |
+| *ing* sebagai "di" (per 1000 kata) | 1,6 | **23,1** |
+| Kalimat 25 kata atau lebih | **8,1%** | 0,4% |
+| Variasi panjang kalimat dalam satu paragraf (SD, median) | **5,0** | 2,6 |
+| Partikel wacana (yo, wae, kok, nah...) per 1000 kata | **20,6** | 4,3 |
+| Konektif formal (kanthi, mula, yaiku...) per 1000 kata | 5,9 | **15,8** |
+| Paragraf dengan kata orang pertama | **48%** | 26% |
 
-LLM menulis bahasa Jawa seperti buku pelajaran yang ditranslasi dari Bahasa
-Indonesia: tanpa napas, tanpa partikel, semua kalimat sama panjang, dan
-ditutup nasihat moral. Penutur asli menulis dari *aku* dan *awak dhewe*,
-buka kalimat pakai *Nah,* dan *Pas...*, campur bebas dengan kosakata
-Indonesia, dan berhenti begitu selesai ngomong.
+LLM menulis bahasa Jawa seperti buku pelajaran: semua kalimat hampir sama
+panjang, *ing* di mana-mana, dan jarang ada orang yang bicara. Tidak satu pun
+dari 150 paragraf itu memakai *neng*, *ning*, *nang*, atau *kui*, empat kata yang
+sangat umum di tulisan penutur asli.
 
-Pola yang sama, lebih kuat lagi, di bahasa lain: Minangkabau 71 partikel per
-1000 kata. Batak 96, dan partikelnya (do/ma/pe) wajib secara gramatika, bukan
-sekadar rasa. Baseline lengkap per bahasa ada di `*/research/`.
+Irama yang seragam muncul juga di Sunda dan Minangkabau. Selebihnya beda per
+bahasa: di Minang, model kecil malah tergelincir jadi Bahasa Indonesia utuh.
+
+Angka partikel sangat tergantung dialek: penulis arek 36 per 1000 kata, penulis
+tengahan 8,5. Batasan lain ada di `*/research/RESEARCH.md`. Sampel LLM-nya baru
+dari satu keluarga model, jadi jangan dibaca sebagai "semua LLM".
 
 ## Sebelum vs Sesudah
 
@@ -66,17 +70,18 @@ di repo ini. Kalau ada yang janggal, justru itu yang kami cari: buka issue.*
 
 | Bahasa | Folder | Status |
 |---|---|---|
-| Jawa (ngoko / ngoko alus / krama) | `javanese/` | prototipe v0, **sedang review penutur asli** |
-| Sunda (loma / lemes) | `sundanese/` | baseline korpus selesai, prototipe menyusul |
-| Minangkabau | `minangkabau/` | baseline korpus selesai |
-| Batak (Toba*) | `batak-toba/` | baseline korpus selesai, scope terbatas |
+| Jawa (ngoko / ngoko alus / krama) | `javanese/` | prototipe v0.1, **paket review putaran 1 siap, menunggu reviewer** |
+| Sunda (loma / lemes) | `sundanese/` | prototipe v0, **paket review putaran 1 siap, menunggu reviewer** |
+| Minangkabau | `minangkabau/` | prototipe v0, **paket review putaran 1 siap, menunggu reviewer** |
+| Batak Toba | `batak-toba/` | varietas korpus terverifikasi*, probe model menunggu penilaian penutur |
 | Melayu | `melayu/` | menunggu keputusan varian |
 
 **Belum ada yang bisa di-install.** Skill bahasa daerah tidak akan dirilis
 sebelum contoh-contohnya lolos review penutur asli. Itu janji repo ini, dan
 alasan kenapa belum ada file di Releases.
 
-*\*Varietas korpus Batak sedang diverifikasi.*
+*\*Korpusnya campuran Toba dan Mandailing. Baseline di sini sudah dipisah, lihat
+`batak-toba/research/RESEARCH.md`.*
 
 ## Ikut bantu (dicari: penutur asli)
 
@@ -96,8 +101,9 @@ anti-slop-nusantara/
 ├── javanese/
 │   ├── SKILL.md          skill utama (prototipe)
 │   ├── references/       register-guide, vocabulary-banlist
-│   └── research/         metodologi, temuan, golden test set, sampel korpus
-├── sundanese/ ...        (struktur sama, menyusul)
+│   └── research/         metodologi, temuan, golden test set, sampel korpus, rounds/
+├── sundanese/ ...        (struktur sama)
+├── tools/                profil korpus, self-screen, pembungkus paket tes
 ├── ITERATION.md          cara kerja siklus review & pipeline paralel
 └── README.md
 ```

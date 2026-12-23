@@ -1,464 +1,172 @@
 {
- "language": "Minangkabau",
- "paragraphs": 8608,
- "sentences": 65508,
- "words": 969966,
- "sent_mean": 14.7,
- "sent_sd": 7.3,
- "pct_17_23": 22.0,
- "pct_le8": 16.5,
- "top_openers": [
-  [
-   "ambo",
-   1451
-  ],
-  [
-   "kalau",
-   1311
-  ],
-  [
-   "tapi",
-   1055
-  ],
-  [
-   "jadi",
-   1048
-  ],
-  [
-   "katiko",
-   985
-  ],
-  [
-   "ado",
-   885
-  ],
-  [
-   "untuak",
-   833
-  ],
-  [
-   "hal",
-   830
-  ],
-  [
-   "salain",
-   826
-  ],
-  [
-   "namun",
-   818
-  ],
-  [
-   "nan",
-   730
-  ],
-  [
-   "di",
-   729
-  ],
-  [
-   "banyak",
-   700
-  ],
-  [
-   "manuruik",
-   698
-  ],
-  [
-   "kareno",
-   650
-  ]
- ],
- "particle_rate_per_1000w": 70.8,
- "top_particles": [
-  [
-   "ko",
-   10093
-  ],
-  [
-   "indak",
-   8802
-  ],
-  [
-   "itu",
-   7633
-  ],
-  [
-   "tu",
-   6955
-  ],
-  [
-   "ndak",
-   5575
-  ],
-  [
-   "nyo",
-   4789
-  ],
-  [
-   "bana",
-   4161
-  ],
-  [
-   "iko",
-   4045
-  ],
-  [
-   "se",
-   3746
-  ],
-  [
-   "juo",
-   3274
-  ],
-  [
-   "lah",
-   2761
-  ],
-  [
-   "apo",
-   1725
-  ],
-  [
-   "lai",
-   1622
-  ],
-  [
-   "pulo",
-   955
-  ],
-  [
-   "sajo",
-   875
-  ]
- ],
- "formal_conn_rate_per_1000w": 8.0,
- "top_formal_conn": [
-  [
-   "dengan",
-   3422
-  ],
-  [
-   "yaitu",
-   1501
-  ],
-  [
-   "namun",
-   1073
-  ],
-  [
-   "oleh",
-   964
-  ],
-  [
-   "karena",
-   463
-  ],
-  [
-   "adalah",
-   182
-  ],
-  [
-   "kemudian",
-   119
-  ],
-  [
-   "tetapi",
-   65
-  ],
-  [
-   "sehingga",
-   3
-  ],
-  [
-   "selanjutnya",
-   1
-  ]
- ],
- "id_function_word_rate_per_1000w": 15.4,
- "top_id_function_words": [
-  [
-   "yang",
-   9106
-  ],
-  [
-   "dengan",
-   3422
-  ],
-  [
-   "namun",
-   1073
-  ],
-  [
-   "karena",
-   463
-  ],
-  [
-   "sangat",
-   214
-  ],
-  [
-   "adalah",
-   182
-  ],
-  [
-   "untuk",
-   167
-  ],
-  [
-   "tersebut",
-   153
-  ],
-  [
-   "merupakan",
-   72
-  ],
-  [
-   "tetapi",
-   65
-  ]
- ],
- "dash_per_paragraph": 0.0016,
- "top_60_words": [
-  [
-   "nan",
-   32802
-  ],
-  [
-   "dan",
-   16402
-  ],
-  [
-   "di",
-   16281
-  ],
-  [
-   "ambo",
-   13078
-  ],
-  [
-   "untuak",
-   12426
-  ],
-  [
-   "urang",
-   10641
-  ],
-  [
-   "ko",
-   10093
-  ],
-  [
-   "jo",
-   9453
-  ],
-  [
-   "yang",
-   9106
-  ],
-  [
-   "indak",
-   8802
-  ],
-  [
-   "dari",
-   8596
-  ],
-  [
-   "ado",
-   8359
-  ],
-  [
-   "awak",
-   8151
-  ],
-  [
-   "bisa",
-   7822
-  ],
-  [
-   "itu",
-   7633
-  ],
-  [
-   "ka",
-   7021
-  ],
-  [
-   "tu",
-   6955
-  ],
-  [
-   "alah",
-   6308
-  ],
-  [
-   "inyo",
-   5978
-  ],
-  [
-   "ndak",
-   5575
-  ],
-  [
-   "kalau",
-   5555
-  ],
-  [
-   "banyak",
-   5422
-  ],
-  [
-   "adolah",
-   5293
-  ],
-  [
-   "katiko",
-   4821
-  ],
-  [
-   "dalam",
-   4795
-  ],
-  [
-   "nyo",
-   4789
-  ],
-  [
-   "an",
-   4679
-  ],
-  [
-   "dek",
-   4612
-  ],
-  [
-   "karano",
-   4461
-  ],
-  [
-   "atau",
-   4392
-  ],
-  [
-   "bana",
-   4161
-  ],
-  [
-   "iko",
-   4045
-  ],
-  [
-   "se",
-   3746
-  ],
-  [
-   "tapi",
-   3649
-  ],
-  [
-   "dapek",
-   3450
-  ],
-  [
-   "dengan",
-   3422
-  ],
-  [
-   "hal",
-   3394
-  ],
-  [
-   "akan",
-   3377
-  ],
-  [
-   "juo",
-   3274
-  ],
-  [
-   "jadi",
-   3185
-  ],
-  [
-   "kawan",
-   3171
-  ],
-  [
-   "manjadi",
-   3039
-  ],
-  [
-   "mambuek",
-   3035
-  ],
-  [
-   "labiah",
-   2927
-  ],
-  [
-   "kini",
-   2843
-  ],
-  [
-   "rumah",
-   2791
-  ],
-  [
-   "lah",
-   2761
-  ],
-  [
-   "nio",
-   2664
-  ],
-  [
-   "pun",
-   2610
-  ],
-  [
-   "salah",
-   2555
-  ],
-  [
-   "hari",
-   2538
-  ],
-  [
-   "sampai",
-   2504
-  ],
-  [
-   "lain",
-   2500
-  ],
-  [
-   "tampek",
-   2483
-  ],
-  [
-   "kalian",
-   2483
-  ],
-  [
-   "anak",
-   2458
-  ],
-  [
-   "harus",
-   2405
-  ],
-  [
-   "pado",
-   2285
-  ],
-  [
-   "sahinggo",
-   2225
-  ],
-  [
-   "kareno",
-   2184
-  ]
- ]
+ "bahasa": "minangkabau",
+ "sumber": "NusaParagraph (IndoNLP/nusa-writes, Apache-2.0), train+valid+test, dedup",
+ "paragraf": 8604,
+ "kalimat": 65044,
+ "kata": 969686,
+ "panjang_kalimat_rerata": 14.9,
+ "panjang_kalimat_sd": 7.5,
+ "sd_dalam_paragraf_median": 5.3,
+ "pct_kalimat_maks_8_kata": 15.8,
+ "pct_kalimat_min_25_kata": 8.8,
+ "laju_per_1000": {
+  "wacana": 22.6,
+  "demonstrativa": 29.6,
+  "negasi": 17.2,
+  "konektif_formal": 22.8,
+  "first_person": 25.0
+ },
+ "laju_kata_fungsi_id": 15.4,
+ "pct_paragraf_tanpa_partikel_wacana": 27.0,
+ "pct_paragraf_ada_orang_pertama": 55.0,
+ "pct_pembuka_konektif_formal": 3.9,
+ "pct_paragraf_buka_era_modern": 0.2,
+ "pct_kalimat_akhir_ajakan_moral": 10.4,
+ "dash_per_paragraf": 0.0016,
+ "rincian": {
+  "wacana": {
+   "bana": 4161,
+   "se": 3745,
+   "juo": 3274,
+   "lah": 2761,
+   "lo": 1682,
+   "lai": 1622,
+   "pulo": 954,
+   "sajo": 875,
+   "kok": 695,
+   "kan": 648,
+   "do": 556,
+   "ma": 458,
+   "yo": 344,
+   "nah": 90,
+   "gai": 47,
+   "mah": 45
+  },
+  "demonstrativa": {
+   "ko": 10091,
+   "itu": 7631,
+   "tu": 6954,
+   "iko": 4033
+  },
+  "negasi": {
+   "indak": 8798,
+   "ndak": 5575,
+   "jan": 1104,
+   "alun": 659,
+   "bukan": 588
+  },
+  "konektif_formal": {
+   "adolah": 5291,
+   "dengan": 3421,
+   "sahinggo": 2223,
+   "tasabuik": 1727,
+   "yaitu": 1498,
+   "marupokan": 1178,
+   "sacaro": 1140,
+   "manuruik": 1112,
+   "namun": 1073,
+   "salain": 998,
+   "oleh": 963,
+   "bahwa": 554,
+   "selain": 430,
+   "adalah": 182,
+   "tersebut": 153,
+   "kemudian": 119,
+   "merupakan": 71,
+   "kudian": 4,
+   "sehingga": 3
+  },
+  "first_person": {
+   "ambo": 13079,
+   "awak": 8151,
+   "den": 1848,
+   "wak": 880,
+   "aden": 273,
+   "denai": 39
+  }
+ },
+ "pembuka_teratas": {
+  "ambo": 1450,
+  "kalau": 1310,
+  "tapi": 1048,
+  "jadi": 1046,
+  "katiko": 984,
+  "ado": 886,
+  "hal": 852,
+  "untuak": 832,
+  "salain": 823,
+  "namun": 816,
+  "nan": 727,
+  "di": 725,
+  "banyak": 699,
+  "manuruik": 696,
+  "kareno": 650,
+  "karano": 604,
+  "salah": 514,
+  "ndak": 508,
+  "dalam": 502,
+  "indak": 460
+ },
+ "kata_teratas": {
+  "nan": 32778,
+  "dan": 16391,
+  "di": 16271,
+  "ambo": 13079,
+  "untuak": 12422,
+  "urang": 10639,
+  "ko": 10091,
+  "jo": 9445,
+  "yang": 9103,
+  "indak": 8798,
+  "dari": 8594,
+  "ado": 8357,
+  "awak": 8151,
+  "bisa": 7822,
+  "itu": 7631,
+  "ka": 7022,
+  "tu": 6954,
+  "alah": 6302,
+  "inyo": 5975,
+  "ndak": 5575,
+  "kalau": 5555,
+  "banyak": 5419,
+  "adolah": 5291,
+  "katiko": 4819,
+  "an": 4813,
+  "dalam": 4794,
+  "nyo": 4789,
+  "dek": 4612,
+  "karano": 4459,
+  "atau": 4388,
+  "bana": 4161,
+  "iko": 4033,
+  "se": 3745,
+  "tapi": 3649,
+  "dapek": 3444,
+  "dengan": 3421,
+  "hal": 3394,
+  "akan": 3375,
+  "juo": 3274,
+  "jadi": 3184,
+  "kawan": 3171,
+  "manjadi": 3038,
+  "mambuek": 3029,
+  "labiah": 2927,
+  "kini": 2841,
+  "rumah": 2790,
+  "lah": 2761,
+  "nio": 2664,
+  "pun": 2608,
+  "salah": 2552,
+  "hari": 2537,
+  "sampai": 2502,
+  "lain": 2497,
+  "tampek": 2483,
+  "kalian": 2483,
+  "anak": 2458,
+  "harus": 2405,
+  "pado": 2284,
+  "sahinggo": 2223,
+  "kareno": 2184
+ }
 }
